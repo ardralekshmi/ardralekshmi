@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Ardra Lekshmi
 
-<!--
-**ardralekshmi/ardralekshmi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MSc Finance & Investment (CFA Pathway) Graduate at the University of Aberdeen with a strong interest in financial analysis, econometrics, valuation, and data analytics.
 
-Here are some ideas to get you started:
+## Areas of Interest
+- Financial Analysis
+- M&A Research
+- Econometrics
+- Portfolio Analysis
+- Financial Modelling
+- Time Series Forecasting
+- Data Visualisation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+- Excel
+- Stata
+- Power BI
+- Financial Modelling
+- Regression Analysis
+- Forecasting
+- Data Interpretation
+
+## Featured Projects
+Coming soon:
+- BRICS M&A Country Risk Analysis
+- UK CPI Forecasting Project
+- Financial Dashboard Project
+- Portfolio Risk Analysis
+
+## Education
+University of Aberdeen  
+MSc Finance & Investment (CFA Pathway)
+
+## Connect With Me
+- LinkedIn: www.linkedin.com/in/ardra-lekshmi
+- Email: lekshmiardra3@gmail.com
